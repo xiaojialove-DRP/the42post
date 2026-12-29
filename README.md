@@ -1,4 +1,5 @@
-<img width="1140" height="1534" alt="cf9192710c05ea5963b54b2801688ef1" src="https://github.com/user-attachments/assets/7a06801f-2eaf-4ec7-87f9-6082664a0d4b" /><img width="1144" height="1592" alt="3745ca5bc9a0cc6867672da453825756" src="https://github.com/user-attachments/assets/aaab70b1-1049-466f-b2d4-f3afb79555a2" /><img width="1146" height="1596" alt="9e2e77c0a699047a8be70a23d9efc332" src="https://github.com/user-attachments/assets/b05ae9ae-67f4-44fd-b59a-73c054b096c2" />
+<img width="1140" height="1534" alt="cf9192710c05ea5963b54b2801688ef1" src="https://github.com/user-attachments/assets/8954f4cd-c34a-44c9-81a7-0570cbd5e161" />
+
 
 
 # THE 42 POST
