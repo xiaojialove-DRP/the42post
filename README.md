@@ -1,3 +1,10 @@
+<img width="1140" height="1534" alt="cf9192710c05ea5963b54b2801688ef1" src="https://github.com/user-attachments/assets/7a06801f-2eaf-4ec7-87f9-6082664a0d4b" />
+
+
+
+
+
+
 # THE 42 POST
 
 [![CI](https://github.com/xiaojialove-DRP/the42post/actions/workflows/ci.yml/badge.svg)](https://github.com/xiaojialove-DRP/the42post/actions/workflows/ci.yml)
